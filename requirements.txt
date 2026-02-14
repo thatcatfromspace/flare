@@ -9,3 +9,5 @@ geopy
 pandas
 scikit-learn
 numpy
+ortools
+matplotlib
